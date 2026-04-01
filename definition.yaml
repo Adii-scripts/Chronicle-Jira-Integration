@@ -1,0 +1,46 @@
+identifier: jira_intern_project
+name: Jira Intern Project
+# parameters:
+#     -   name: API Root
+#         default_value: https://api.vatcomply.com
+#         type: string
+#         description: API Root for the integration. In this case, we are integrating with "api.vatcomply.com" service.
+#         is_mandatory: true
+#         integration_identifier: SampleIntegration
+#     -   name: Password Field
+#         default_value: Google SecOps
+#         type: password
+#         description: Example of API password field parameter. API doesn't require authentication, this parameter is just for showcase purpose.
+#         is_mandatory: false
+#         integration_identifier: SampleIntegration
+#     -   name: Verify SSL
+#         default_value: true
+#         type: boolean
+#         description: If selected, the integration validates the SSL certificate when connecting to API Service. Selected by default.
+#         is_mandatory: false
+#         integration_identifier: SampleIntegration
+parameters:
+  - name: "API Root"
+    identifier: "api_root"
+    type: "String"
+    description: "The base URL for Jira (e.g. https://your-domain.atlassian.net)"
+    is_mandatory: true
+    integration_identifier: "jira_intern_project"  
+  - name: "Username"
+    identifier: "username"
+    type: "String"
+    description: "Your Jira email address"
+    is_mandatory: true
+    integration_identifier: "jira_intern_project"  
+
+  - name: "API Token"
+    identifier: "api_token"
+    type: "Password"
+    description: "Your Jira API Token"
+    is_mandatory: true
+    integration_identifier: "jira_intern_project"  
+documentation_link: https://cloud.google.com/chronicle/docs/soar/marketplace-integrations/SampleIntegration
+categories: []
+svg_logo_path: resources/logo.svg
+image_path: resources/image.png
+

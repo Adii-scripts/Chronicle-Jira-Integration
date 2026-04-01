@@ -1,0 +1,48 @@
+Name: CreateIssue
+DisplayName: Create Issue
+Description: Creates a new issue in a specified Jira project using the Jira Cloud REST API v3.
+IsCustom: false
+Script: CreateIssue.py
+TimeoutSeconds: 60
+IsEnabled: true
+IsAsync: false
+DynamicResultsMetadata:
+  - ResultName: JsonResult
+    ResultDescription: "JSON object containing the created issue details, including the issue key."
+    ResultExample: '{"id": "10001", "key": "PROJ-1", "self": "https://your-domain.atlassian.net/rest/api/3/issue/10001"}'
+
+Parameters:
+  - Name: Project Key
+    DisplayName: Project Key
+    Type: 2
+    Description: "The key of the Jira project where the issue will be created. Example: PROJ"
+    IsMandatory: true
+    DefaultValue: ""
+
+  - Name: Summary
+    DisplayName: Summary
+    Type: 2
+    Description: "A brief, one-line summary of the issue."
+    IsMandatory: true
+    DefaultValue: ""
+
+  - Name: Description
+    DisplayName: Description
+    Type: 2
+    Description: "Detailed description of the issue. Rendered using Atlassian Document Format (ADF)."
+    IsMandatory: false
+    DefaultValue: ""
+
+  - Name: Issue Type
+    DisplayName: Issue Type
+    Type: 2
+    Description: "The type of issue to create. Example: Bug, Task, Story"
+    IsMandatory: true
+    DefaultValue: "Task"
+
+  - Name: Labels
+    DisplayName: Labels
+    Type: 2
+    Description: "Comma-separated list of labels to apply to the issue. Example: security,soar,alert"
+    IsMandatory: false
+    DefaultValue: ""
